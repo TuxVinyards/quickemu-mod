@@ -1,12 +1,10 @@
 # quickemu-mod  / quickemu-wrap
 
-## Quickemu / Quickget wrapping script
+## [See: qqxproject.org](https://qqxproject.org/)
 
-### Powerful text based User Interface  
+### @ 2023 semi-archived and REPLACED by qqX
 
 \@2023.08.26  
-
-[qqX](https://github.com/TuxVinyards/qqX) is now released.  Check it out .... 
 
 - An alternative to quickgui for more advanced users
 - Extra diagnostics, easy customising & installation

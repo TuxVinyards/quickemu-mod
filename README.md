@@ -1,6 +1,6 @@
 # quickemu-mod  / quickemu-wrap
 
-## [See: qqxproject.org](https://qqxproject.org/)
+## See: [qqxproject.org](https://github.com/qqxproject/qqX)
 
 ### @ 2023 semi-archived and REPLACED by qqX
 
